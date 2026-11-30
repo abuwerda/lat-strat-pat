@@ -3,6 +3,8 @@
 
 # Mapping lateral stratigraphy at Palaeolithic surface sites: a case study from Dhofar, Oman
 
+**This compendium has moved to Zenodo.** Version 2.0, with cleaned code, the full dataset and all outputs, is at https://doi.org/10.5281/zenodo.24686584. Please use and cite the Zenodo record; this repository holds version 1.0 and is no longer updated.
+
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/abuwerda/lat-strat-pat/master?urlpath=rstudio)
 
 This repository contains the data and code for our paper:
